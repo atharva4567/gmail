@@ -1,0 +1,4 @@
+{
+  "name": "Gmail Attachment Guard",
+  "description": "A Chrome Extension that prevents sending emails if 'attached' is mentioned but no file is included."
+}

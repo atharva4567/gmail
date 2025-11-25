@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Attachment Guard",
+  "version": "1.0.0",
+  "description": "Blocks Gmail from sending if the user mentions 'attached' but forgets the file.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://mail.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://mail.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
